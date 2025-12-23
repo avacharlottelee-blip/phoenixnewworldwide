@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phoenix Worldwide | The New Generation of Travel</title>
+    
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1369289217531728');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1369289217531728&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: #fff;
+            color: #000;
+            overflow-x: hidden;
+        }
+
+        .cinzel { font-family: 'Cinzel', serif; }
+
+        .gold-brand {
+            background: linear-gradient(to bottom, #c5a059, #8e6d2f);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 900;
+            letter-spacing: 0.2em;
+        }
+
+        .gold-cta {
+            background: linear-gradient(135deg, #c5a059 0%, #8e6d2f 100%);
+            color: white;
+            transition: all 0.3s ease;
+            letter-spacing: 0.1em;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .gold-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(142, 109, 47, 0.3);
+            filter: brightness(1.1);
+        }
+
+        .hero-container {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .beach-hero {
+            position: relative;
+            width: 100%;
+            height: 45vh;
+            background: url('https://images.unsplash.com/photo-1506929113614-bb401494823a?q=80&w=2000&auto=format&fit=crop') no-repeat center center/cover;
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+        }
+
+        .input-field:focus {
+            outline: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero-container">
+        
+        <!-- Header -->
+        <header class="w-full py-6 px-8 flex justify-between items-center bg-white">
+            <div class="gold-brand text-xl uppercase">
+                Phoenix Worldwide
+            </div>
+            <div class="hidden md:block text-[10px] tracking-[0.3em] uppercase text-gray-400 font-bold">
+                The New Generation of Travel
+            </div>
+        </header>
+
+        <!-- Beach Image Section -->
+        <div class="beach-hero">
+            <div class="absolute inset-0 bg-black/10"></div>
+        </div>
+
+        <!-- Main Content Area -->
+        <main class="flex-grow flex flex-col items-center justify-center px-6 -mt-12 md:-mt-20 z-10 pb-12">
+            
+            <div class="max-w-3xl w-full text-center space-y-6">
+                
+                <h1 class="cinzel text-4xl md:text-7xl font-bold leading-tight text-gray-900 tracking-tight">
+                    MAKE MONEY ONLINE <br>
+                    <span class="gold-brand">WITH TRAVEL</span>
+                </h1>
+
+                <p class="text-gray-500 text-sm md:text-lg max-w-xl mx-auto font-light leading-relaxed italic">
+                    “The Elite Blueprint. Full mentorship included. Work remote. Powered by Evolution.”
+                </p>
+
+                <!-- Lead Form Capsule -->
+                <div class="mt-10 bg-white p-2 rounded-full shadow-2xl border border-gray-100 max-w-lg mx-auto flex flex-col md:flex-row gap-2">
+                    <input 
+                        type="email" 
+                        id="emailField"
+                        required
+                        placeholder="Enter your email address" 
+                        class="flex-grow px-8 py-4 rounded-full text-gray-700 outline-none text-base font-light"
+                    >
+                    <button 
+                        id="submitBtn"
+                        class="gold-cta px-10 py-4 rounded-full uppercase text-sm"
+                    >
+                        Get Started
+                    </button>
+                </div>
+
+                <!-- Invitation Note -->
+                <div class="pt-8 flex items-center justify-center space-x-4 opacity-40">
+                    <div class="h-[1px] w-8 bg-gray-300"></div>
+                    <span class="text-[9px] uppercase tracking-[0.2em] font-bold text-gray-600">Exclusive Invitation</span>
+                    <div class="h-[1px] w-8 bg-gray-300"></div>
+                </div>
+
+            </div>
+        </main>
+
+        <footer class="py-6 text-center">
+            <p class="text-[9px] tracking-[0.4em] text-gray-300 uppercase">
+                © Phoenix Worldwide Concierge • Established MMXXV
+            </p>
+        </footer>
+
+    </div>
+
+    <script>
+        const btn = document.getElementById('submitBtn');
+        const email = document.getElementById('emailField');
+
+        const handleSubmit = () => {
+            const emailValue = email.value.trim();
+            
+            // Validación simple de email
+            if(!emailValue.includes('@') || emailValue.length < 5) {
+                email.style.borderColor = '#c5a059';
+                email.placeholder = "VALID EMAIL REQUIRED";
+                return;
+            }
+
+            // --- TRACKING DE META PIXEL ---
+            // Disparamos el evento de 'Lead' justo antes de la redirección
+            if(typeof fbq !== 'undefined') {
+                fbq('track', 'Lead', {
+                    content_name: 'Phoenix Hero Landing Lead',
+                    value: 0.00,
+                    currency: 'USD'
+                });
+            }
+
+            btn.disabled = true;
+            btn.innerText = "STARTING...";
+            
+            // CONFIGURA TU DESTINO AQUÍ
+            // Puedes cambiar esto por tu link de WhatsApp o el de Evolution
+            const telefono = "TU_NUMERO_AQUI"; // Ejemplo: 5215512345678 (sin el +)
+            const mensaje = encodeURIComponent("I want to make money with travel! My email is: " + emailValue);
+            const destination = `https://wa.me/${telefono}?text=${mensaje}`;
+
+            // Pequeño delay de 1 segundo para asegurar que el pixel registre el evento
+            setTimeout(() => {
+                window.location.href = destination;
+            }, 1000);
+        };
+
+        btn.addEventListener('click', handleSubmit);
+        
+        // Soporte para presionar 'Enter' en el teclado
+        email.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') handleSubmit();
+        });
+    </script>
+</body>
+</html>
